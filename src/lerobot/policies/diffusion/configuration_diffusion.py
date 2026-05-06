@@ -148,6 +148,7 @@ class DiffusionConfig(PreTrainedConfig):
     # Optimization
     compile_model: bool = False
     compile_mode: str = "reduce-overhead"
+    gradient_checkpointing: bool = False
 
     # Loss computation
     do_mask_loss_for_padding: bool = False
